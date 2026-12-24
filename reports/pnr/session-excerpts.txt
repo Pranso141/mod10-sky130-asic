@@ -1,0 +1,33 @@
+Selected Innovus log lines in session order. Repeated messages omitted.
+
+innovus.log1
+   67  **ERROR: (IMPTCM-168):	Ambiguous option name "-T" matches more than one option: "-temperature -thru_substrate_cell_subckt_file". You must use the full option name, or a unique prefix of one of the legal options.
+   83  **ERROR: (IMPSE-110):	File 'scripts/mmmc.tcl' line 5: errors out.
+  159  Hooked 0 DB cells to tlib cells.
+  567  **ERROR: (IMPOPT-6029):	Timing Library is not loaded yet.
+ 1302  Short   Totals
+ 1303  li1          18       18
+
+innovus.log6
+   96  Hooked 428 DB cells to tlib cells.
+  277  **ERROR: (IMPTCM-162):	"unithd" does not match any object in design for specified type "site " object in command "create_floorplan".
+  300  #% Begin add_rings (date=12/24 22:19:39, mem=2472.0M)
+  305  Innovus terminated by internal (SEGV) error/signal.
+
+innovus.log7
+   65  **WARN: (TECHLIB-302):	No function defined for cell 'sky130_fd_sc_hd__lpflow_decapkapwr_8'. The cell will only be used for analysis.
+  118  Hooked 428 DB cells to tlib cells.
+  141  **WARN: (IMPEXT-2773):	The via resistance between layers POLY and M1 could not be determined from the LEF technology file because the via resistance specification is missing. A default of 4 Ohms will be used as via resistance between these layers.
+  153  **WARN: (IMPEXT-2766):	The sheet resistance for layer M1 is not defined in the cap table. Therefore, the LEF value 12.8 will be used instead. To avoid this message, update the relevant cap table to include the sheet resistance for the specified layer and read it back in.
+  568  **WARN: (IMPOPT-665):	clk : Net has unplaced terms or is connected to uplaced instances in design.
+  672  **WARN: (IMPEXT-6197):	The Cap table file is not specified. This will result in lower parasitic accuracy when using pre_route extraction or post_route extraction with effort level 'low'. It is recommended to generate the Cap table file using the 'write_cap_table' command and specify it before extraction using 'create_rc_corner/update_rc_corner -cap_table'.
+ 2954  **ERROR: (IMPCCOPT-2215):	The route/traversal graph for net 'clk' is not fully connected.
+ 3245  #WARNING (NRIF-95) Option set_db route_top_routing_layer has invalid value "0". Reset to max routing layer "6".
+ 4599  Verification Complete : 17 Viols.  0 Wrngs.
+ 5540  **ERROR: (IMPOPT-6080):	AAE-SI Optimization can only be turned on when the timing analysis mode is set to OCV.
+ 6636  special_vias:  40
+ 7261  Verification Complete : 76 Viols.  0 Wrngs.
+ 7616  Total markers: 350
+ 7619  Non-VGND markers: 274
+ 7622  VNB pin markers: 33
+ 8038  **WARN: (IMPOGDS-391):	Line 5: Object Type 'NAME' specified with layer 'li1' is not legal. The map file maybe being a DFII/Virtuoso map file. For a list of legal object types refer to the map file syntax in the User Guide.

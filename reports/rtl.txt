@@ -1,0 +1,4 @@
+Icarus Verilog RTL simulation (terminal excerpt)
+Checks Passed : 167
+Checks Failed : 0
+RESULT        : ALL TESTS PASSED
