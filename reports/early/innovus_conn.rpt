@@ -1,0 +1,32 @@
+VERIFY_CONNECTIVITY use new engine.
+
+******** Start: VERIFY CONNECTIVITY ********
+Start Time: Thu Dec 24 21:56:44 2026
+
+Design Name: modten
+Database Units: 1000
+Design Boundary: (0.0000, 0.0000) (53.8200, 53.7200)
+Error Limit = 1000; Warning Limit = 50
+Check all nets
+**WARN: (IMPVFC-97):	IO pin clk of net clk has not been assigned. Please make sure it is assigned and rerun check_connectivity.
+**WARN: (IMPVFC-97):	IO pin nrst of net nrst has not been assigned. Please make sure it is assigned and rerun check_connectivity.
+**WARN: (IMPVFC-97):	IO pin count[3] of net count[3] has not been assigned. Please make sure it is assigned and rerun check_connectivity.
+**WARN: (IMPVFC-97):	IO pin count[2] of net count[2] has not been assigned. Please make sure it is assigned and rerun check_connectivity.
+**WARN: (IMPVFC-97):	IO pin count[1] of net count[1] has not been assigned. Please make sure it is assigned and rerun check_connectivity.
+**WARN: (IMPVFC-97):	IO pin count[0] of net count[0] has not been assigned. Please make sure it is assigned and rerun check_connectivity.
+Net VGND: has an unconnected terminal, has special routes with opens, has regular routing with opens.
+
+Begin Summary 
+    37 Problem(s) (IMPVFC-96): Terminal(s) are not connected.
+    1 Problem(s) (IMPVFC-200): Special Wires: Pieces of the net are not connected together.
+    42 Problem(s) (IMPVFC-92): Pieces of the net are not connected together.
+    80 total info(s) created.
+End Summary
+
+End Time: Thu Dec 24 21:56:44 2026
+Time Elapsed: 0:00:00.0
+
+******** End: VERIFY CONNECTIVITY ********
+  Verification Complete : 80 Viols.  0 Wrngs.
+  (CPU Time: 0:00:00.0  MEM: 0.738M)
+

@@ -1,0 +1,17 @@
+/build/
+/outputs/
+/sim/
+/fv/
+/timingReports/
+*.log*
+*.cmd*
+*.vcd
+*.vvp
+*.db/
+*.old
+*.tif.gz
+*.tstamp
+.cadence/
+innovus_temp_*/
+__pycache__/
+.env

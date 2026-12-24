@@ -1,0 +1,6 @@
+Source: archived tb_modten.vcd, Icarus Verilog, tb_modten scope
+Last timestamp: 1162000 ps
+Final pass_count = 10011011 (binary) = 155
+Final fail_count = 0
+Gate-level hierarchy includes mapped nets. RTL-only injection is skipped.
+Original waveform SHA-256: 881f54f50fe2bceeaf99557a0be6998cb3aa9c720be7d2f0d07069d8be710932

@@ -1,0 +1,225 @@
+(DELAYFILE
+  (SDFVERSION  "OVI 3.0")
+  (DESIGN      "modten")
+  (DATE        "Thu Dec 24 20:59:50 IST 2026")
+  (VENDOR      "Cadence, Inc.")
+  (PROGRAM     "Genus(TM) Synthesis Solution")
+  (VERSION     "25.10-p002_1")
+  (DIVIDER     .)
+  (VOLTAGE     ::1.8)
+  (PROCESS     "::1.0")
+  (TEMPERATURE ::25.0)
+  (TIMESCALE   1ps)
+  (CELL
+     (CELLTYPE "sky130_fd_sc_hd__dfrtn_1")
+     (INSTANCE count_reg\[1\])
+     (DELAY
+        (ABSOLUTE
+          (PORT RESET_B (::0.0))
+          (PORT CLK_N (::0.0))
+          (PORT D (::3.8))
+          (IOPATH CLK_N Q (::383) (::318))
+        )
+     )
+     (TIMINGCHECK
+        (SETUPHOLD (negedge D) (negedge CLK_N) (::178) (::-104))
+        (SETUPHOLD (posedge D) (negedge CLK_N) (::6) (::45))
+     )
+  )
+  (CELL
+     (CELLTYPE "sky130_fd_sc_hd__dfrtn_1")
+     (INSTANCE count_reg\[3\])
+     (DELAY
+        (ABSOLUTE
+          (PORT RESET_B (::0.0))
+          (PORT CLK_N (::0.0))
+          (PORT D (::3.8))
+          (IOPATH CLK_N Q (::364) (::303))
+        )
+     )
+     (TIMINGCHECK
+        (SETUPHOLD (negedge D) (negedge CLK_N) (::180) (::-106))
+        (SETUPHOLD (posedge D) (negedge CLK_N) (::-5) (::54))
+     )
+  )
+  (CELL
+     (CELLTYPE "sky130_fd_sc_hd__dfrtn_1")
+     (INSTANCE count_reg\[2\])
+     (DELAY
+        (ABSOLUTE
+          (PORT RESET_B (::0.0))
+          (PORT CLK_N (::0.0))
+          (PORT D (::3.8))
+          (IOPATH CLK_N Q (::396) (::329))
+        )
+     )
+     (TIMINGCHECK
+        (SETUPHOLD (negedge D) (negedge CLK_N) (::174) (::-100))
+        (SETUPHOLD (posedge D) (negedge CLK_N) (::-10) (::58))
+     )
+  )
+  (CELL
+     (CELLTYPE "sky130_fd_sc_hd__dfrtn_1")
+     (INSTANCE count_reg\[0\])
+     (DELAY
+        (ABSOLUTE
+          (PORT RESET_B (::0.0))
+          (PORT CLK_N (::0.0))
+          (PORT D (::3.8))
+          (IOPATH CLK_N Q (::401) (::332))
+        )
+     )
+     (TIMINGCHECK
+        (SETUPHOLD (negedge D) (negedge CLK_N) (::174) (::-100))
+        (SETUPHOLD (posedge D) (negedge CLK_N) (::-10) (::58))
+     )
+  )
+  (CELL
+     (CELLTYPE "sky130_fd_sc_hd__nor3b_1")
+     (INSTANCE g369__2398)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::3.1))
+          (PORT B (::3.1))
+          (PORT C_N (::1.9))
+          (IOPATH C_N Y (::164) (::130))
+          (IOPATH A Y (::174) (::59))
+          (IOPATH B Y (::198) (::85))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "sky130_fd_sc_hd__nor2_1")
+     (INSTANCE g367__5107)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::3.1))
+          (PORT B (::3.1))
+          (IOPATH A Y (::98) (::50))
+          (IOPATH B Y (::114) (::65))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "sky130_fd_sc_hd__nor2_1")
+     (INSTANCE g368__6260)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::4.7))
+          (PORT B (::3.1))
+          (IOPATH A Y (::96) (::60))
+          (IOPATH B Y (::114) (::65))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "sky130_fd_sc_hd__a21oi_1")
+     (INSTANCE g365__4319)
+     (DELAY
+        (ABSOLUTE
+          (PORT A1 (::3.1))
+          (PORT A2 (::3.0))
+          (PORT B1 (::3.1))
+          (IOPATH A1 Y (::111) (::55))
+          (IOPATH B1 Y (::142) (::65))
+          (IOPATH A2 Y (::122) (::56))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "sky130_fd_sc_hd__o21ai_0")
+     (INSTANCE g370__8428)
+     (DELAY
+        (ABSOLUTE
+          (PORT A1 (::2.4))
+          (PORT A2 (::3.5))
+          (PORT B1 (::3.5))
+          (IOPATH A1 Y (::312) (::144))
+          (IOPATH B1 Y (::128) (::121))
+          (IOPATH A2 Y (::300) (::136))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "sky130_fd_sc_hd__o21ai_0")
+     (INSTANCE g371__5526)
+     (DELAY
+        (ABSOLUTE
+          (PORT A1 (::2.4))
+          (PORT A2 (::2.3))
+          (PORT B1 (::2.2))
+          (IOPATH A1 Y (::158) (::88))
+          (IOPATH B1 Y (::68) (::75))
+          (IOPATH A2 Y (::133) (::66))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "sky130_fd_sc_hd__nand2_1")
+     (INSTANCE g373__6783)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::3.1))
+          (PORT B (::3.0))
+          (IOPATH A Y (::59) (::54))
+          (IOPATH B Y (::79) (::67))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "sky130_fd_sc_hd__nor2b_1")
+     (INSTANCE g372__3680)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::3.1))
+          (PORT B_N (::1.9))
+          (IOPATH A Y (::99) (::46))
+          (IOPATH B_N Y (::128) (::116))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "sky130_fd_sc_hd__inv_1")
+     (INSTANCE g375)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::3.0))
+          (IOPATH A Y (::61) (::45))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "sky130_fd_sc_hd__nor2_1")
+     (INSTANCE g374__1617)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::3.1))
+          (PORT B (::3.1))
+          (IOPATH A Y (::120) (::53))
+          (IOPATH B Y (::109) (::53))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "sky130_fd_sc_hd__nand2_1")
+     (INSTANCE g376__2802)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::3.1))
+          (PORT B (::3.0))
+          (IOPATH A Y (::71) (::64))
+          (IOPATH B Y (::74) (::61))
+        )
+     )
+  )
+  (CELL
+     (CELLTYPE "sky130_fd_sc_hd__inv_1")
+     (INSTANCE g377)
+     (DELAY
+        (ABSOLUTE
+          (PORT A (::3.0))
+          (IOPATH A Y (::58) (::42))
+        )
+     )
+  )
+)
